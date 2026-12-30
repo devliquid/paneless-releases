@@ -6,7 +6,7 @@ Get the newest version from [Releases](https://github.com/devliquid/paneless-rel
 
 **How it works**
 
-- Programs first run without any Windows, with the help of [Wine](https://www.winehq.org). Paneless fetches Wine once (73 MB) and adds missing parts, such as Visual C++ or .NET, by itself.
+- Programs first run without any Windows, with the help of [Wine](https://www.winehq.org). Paneless fetches Wine once (99 MB) and adds missing parts, such as Visual C++ or .NET, by itself.
 - Some programs only work with real Windows. For those, Paneless can keep a slimmed-down Windows hidden in the background; you only see the windows of its programs. That is optional. It takes about 45 minutes to set up, without clicks, and about 20 GB of disk space.
 - The hidden Windows needs its own license. You can use Microsoft's own 90-day trial of Windows 11 Enterprise, or your own Windows 10 or 11 Pro, Enterprise or Education with its key. After 90 days the trial has to be set up again. Windows Home does not work.
 
@@ -15,10 +15,10 @@ Get the newest version from [Releases](https://github.com/devliquid/paneless-rel
 - Linux Mint 22 or Ubuntu 24.04, 64-bit. It was tested on Linux Mint 22.3; other systems are untried.
 - For the hidden Windows: a processor with virtualization turned on, 8 GB of memory or more.
 
-**What to expect from this first version**
+**What to expect**
 
-- Tried and working: Notepad++, 7-Zip, VLC, KeePass and Greenshot. WinMerge works but shows an empty menu bar without Windows.
-- Not tried yet: games, sound, Microsoft Office and Photoshop.
+- Of 40 popular programs we tried, 34 install and open without Windows, such as Firefox, LibreOffice, GIMP, OBS Studio, Blender, Krita, Telegram, Slack, WinRAR, TeamViewer and UltiMaker Cura. Paint.NET and Acrobat Reader need the hidden Windows. Chrome, Spotify, Epic Games Launcher and Everything do not work; Paneless points to what to use on Linux instead.
+- Not tried yet: signing in, calls, recording, games, sound, Microsoft Office and Photoshop.
 - Not for games with cheat protection or for heavy 3D work: the hidden Windows has no 3D graphics card.
 - Printing from the hidden Windows is not connected yet.
 - When a program can't work, Paneless says why and what to try next.
